@@ -6,9 +6,9 @@
 [![Flask](https://img.shields.io/badge/Flask-3.0.3-lightgrey.svg?logo=flask)](https://flask.palletsprojects.com/en/3.0.x/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16.1-orange.svg?logo=tensorflow)](https://www.tensorflow.org/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://github.com/username/repo)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://github.com/touseef7878/Detection-of-WildFire)
 
-**Built by Touseef Ur Rehman**
+**Created by Touseef**
 </div>
 
 ## Demo 🎥
@@ -75,8 +75,8 @@ The system includes three models:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ZephyrusBlaze/Wildfire-Detection
-cd Wildfire-Detection
+git clone https://github.com/touseef7878/Detection-of-WildFire
+cd Detection-of-WildFire
 ```
 
 ### 2. Create and activate a virtual environment

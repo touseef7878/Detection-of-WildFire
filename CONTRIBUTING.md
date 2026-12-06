@@ -1,6 +1,6 @@
 # Contributing to Wildfire Detection System
 
-Thank you for your interest in contributing to this project, built by **Touseef Ur Rehman**. Contributions of all kinds are welcome — bug reports, new features, documentation improvements, or UI enhancements.
+Thank you for your interest in contributing to this project, created by **Touseef**. Repository: [Detection-of-WildFire](https://github.com/touseef7878/Detection-of-WildFire) Contributions of all kinds are welcome — bug reports, new features, documentation improvements, or UI enhancements.
 
 ---
 
